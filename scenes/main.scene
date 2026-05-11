@@ -1,0 +1,21 @@
+texture textureName "/path/to/textures/texture.png"
+texture cubeTex "/assets/textures/cubeTex.png"
+//I think we will deal with textures with materials
+//so we will be using syntax like
+//[MATERIALS]
+//material materialName "path/to/materials/material.mat"
+
+
+mesh meshName "path/to/models/model.gltf"
+mesh cube "assets/models/cube.gltf"
+
+
+entity "cube" {
+  mesh cube
+
+  texture cubeTex
+
+  position 0 0 0
+  rotation 0 0 0
+  scale 1 1 1
+}
